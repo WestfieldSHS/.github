@@ -12,7 +12,8 @@
 # Resources
 ## Stage 6 - Software Engineering
 * [Python Fundamentals](https://github.com/WestfieldSHS/PythonFundamentals-CS50P), a fork of Harvard's CS50 Python course for Codepsaces.
-* [Python Flask PWA Template](https://github.com/WestfieldSHS/SE2026_Flask_PWA_Programming_For_The_Web_Task_Template), a guided development task for students to build their first PWA to the W3C standard using Python Flask and SQLite3 for the backend.
+* [Learn SQL Basics](https://github.com/WestfieldSHS/Learn_SQL_Basics), a fork of Tempe HS. Interactive tutorials to learn SQL databases with a Star Wars theme. 
+* [Python Flask PWA Template](https://github.com/WestfieldSHS/SE2026_Flask_PWA_Programming_For_The_Web_Task_Template), a guided development task forked from Tempe HS for students to build their first PWA to the W3C standard using Python Flask and SQLite3 for the backend.
 
 ## Stage 5 - Computing Technology
 * [Bird Game Template](https://github.com/WestfieldSHS/2026-10COMP-BirdGame), a template repository containing instruction booklets and game assets for the for the PyGameZero 'Bird Game' project.
